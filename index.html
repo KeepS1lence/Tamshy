@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Духи на розлив</title>
+<meta name="description" content="Какие духи есть в наличии: колбы по 5 и 10 мл">
+<meta name="theme-color" content="#dce8e5">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-180.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <h1 id="shop"></h1>
+  <button class="link" id="account" type="button">Войти</button>
+</header>
+<main>
+  <p class="notice" id="notice" role="status" hidden></p>
+  <section id="shelfView">
+    <input id="q" type="search" placeholder="Бренд, название или нота" aria-label="Поиск духов" autocomplete="off">
+    <div class="chips" id="chips" role="group" aria-label="Семейство"></div>
+    <ul class="shelf" id="shelf" aria-busy="true"></ul>
+  </section>
+  <section id="historyView" hidden>
+    <h2>История</h2>
+    <div id="history"></div>
+  </section>
+</main>
+<nav class="bar" id="bar" hidden aria-label="Действия">
+  <button type="button" class="ghost" id="toggleView">История</button>
+  <button type="button" class="ghost" id="newItem">Новые духи</button>
+  <button type="button" class="main" id="refill">Пополнить</button>
+</nav>
+<dialog id="dlg"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="config.js"></script>
+<script src="demo.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
